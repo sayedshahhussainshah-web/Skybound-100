@@ -1,0 +1,6 @@
+{
+  "name": "Skybound 100",
+  "description": "A 100-level procedurally generated 2D platformer with escalating difficulty tiers every 10 levels, dynamic biomes, coins, enemies, and automatic progress saving.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
